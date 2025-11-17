@@ -1,0 +1,37 @@
+{
+  "job_roles": [
+    "Backend Developer",
+    "Cloud Engineer",
+    "Data Analyst",
+    "Data Scientist",
+    "Frontend Developer",
+    "NA",
+    "Software Developer"
+  ],
+  "education_levels": [
+    "NA",
+    "B.Tech",
+    "Degree",
+    "M.Tech",
+    "MBA",
+    "MS",
+    "PhD"
+  ],
+  "locations": [
+    "NA",
+    "Abroad",
+    "Bangalore",
+    "Chennai",
+    "Hybrid",
+    "Hyderabad",
+    "Mumbai",
+    "Noida",
+    "Pune",
+    "Remote"
+  ],
+  "genders": [
+    "Female",
+    "Male",
+    "NA"
+  ]
+}
